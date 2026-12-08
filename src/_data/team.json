@@ -37,6 +37,15 @@
       "op_home": false
     },
     {
+      "naam": "Floor Slagter",
+      "rol_kort": "Scale-up expert",
+      "rol": "Scale-up expert",
+      "bio": "Ik stap in als je team harder groeit dan je leiderschap. Ik help je leiders en teams meegroeien, zodat de organisatie de snelheid aankan.",
+      "linkedin": "",
+      "foto": "/img/uploads/floor.jpg",
+      "op_home": false
+    },
+    {
       "naam": "Robin Pot",
       "rol_kort": "AI en automation op maat, voor het MKB",
       "rol": "Partner",
@@ -52,15 +61,6 @@
       "bio": "Ik stap in als je vastloopt op de vraag wat de volgende stap is. Ik bouwde zelf een bedrijf van start-up tot exit en weet wat elke fase vraagt.",
       "linkedin": "",
       "foto": "/img/uploads/david.jpg",
-      "op_home": false
-    },
-    {
-      "naam": "Floor Slagter",
-      "rol_kort": "Scale-up expert",
-      "rol": "Scale-up expert",
-      "bio": "Ik stap in als je team harder groeit dan je leiderschap. Ik help je leiders en teams meegroeien, zodat de organisatie de snelheid aankan.",
-      "linkedin": "",
-      "foto": "/img/uploads/floor.jpg",
       "op_home": false
     }
   ]
