@@ -14,7 +14,7 @@ praktisch:
 knop: Bekijk op YouTube
 knop_url: https://youtu.be/6K_z_4E1esw
 youtube_url: https://youtu.be/6K_z_4E1esw
-spotify_url: https://open.spotify.com/episode/1bIDY5Sw1jqZxcTCpZ2kVK?si=Ao_NqLtXRZuqFgRJSjAp-Q
+spotify_url: https://open.spotify.com/episode/1bIDY5Sw1jqZxcTCpZ2kVK?si=08108f1ec9b942e3
 ---
 
 Wat als je grootste klant wegvalt? Dat is de vraag in het gesprek tussen host Marleen Merx en Liza Luesink, medeoprichter van Duwtje, een creatief bureau voor gedragsverandering. Door stilstand bij de overheid viel dit voorjaar het grootste deel van de omzet in korte tijd weg. Een half jaar later stroomt het werk weer binnen.
@@ -28,7 +28,7 @@ In deze aflevering deelt ze eerlijk wat ze daarbij leerde:
 
 [Bekijk de aflevering op YouTube](https://youtu.be/6K_z_4E1esw)
 
-Liever luisteren? [Beluister De Scale-up Code op Spotify](https://open.spotify.com/show/0ZHpMibhMseRaRBabN7lmC).
+Liever luisteren? [Beluister deze aflevering op Spotify](https://open.spotify.com/episode/1bIDY5Sw1jqZxcTCpZ2kVK?si=08108f1ec9b942e3).
 
 ## Over De Scale-up Code
 
