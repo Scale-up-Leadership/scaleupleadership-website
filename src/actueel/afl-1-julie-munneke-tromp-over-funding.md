@@ -1,7 +1,7 @@
 ---
 titel: Julie Munneke-Tromp over funding
 soort: Podcast
-uitgelicht: true
+uitgelicht: false
 datum: 26-11-2026
 auteur: Miriam Cnossen
 status: Aflevering 1
