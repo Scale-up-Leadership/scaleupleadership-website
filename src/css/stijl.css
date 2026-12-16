@@ -836,3 +836,10 @@ a.pakket-card .pakket-badge {
   .tl-stap:last-child::before { bottom: auto; height: 10px; }
   .tl-bol { position: absolute; left: 0; top: 0; margin: 0; }
 }
+
+
+/* Uitgelichte afbeelding altijd volledig tonen (niet bijsnijden) */
+.uitgelicht-beeld { background-size: contain; background-repeat: no-repeat; background-color: #13100d; }
+@media (max-width: 768px) {
+  .uitgelicht-beeld { min-height: 0; aspect-ratio: 16 / 9; }
+}
