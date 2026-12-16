@@ -40,6 +40,18 @@ export default function (eleventyConfig) {
     api.getFilteredByGlob("src/actueel/*.md").sort((a, b) => b.data.datum - a.data.datum)
   );
 
+  // Links naar andere websites (YouTube, Spotify, LinkedIn enz.) openen altijd
+  // in een nieuw tabblad, zodat onze eigen website open blijft staan.
+  eleventyConfig.addTransform("externe-links", function (inhoud) {
+    const pad = (this.page && this.page.outputPath) || "";
+    if (typeof pad !== "string" || !pad.endsWith(".html")) return inhoud;
+    return inhoud.replace(/<a\s[^>]*href="https?:\/\/[^"]*"[^>]*>/gi, (tag) => {
+      if (/scaleupleadership\.nl/i.test(tag) || /\starget=/i.test(tag)) return tag;
+      const rel = /\srel=/i.test(tag) ? "" : ' rel="noopener"';
+      return tag.replace(/>$/, ' target="_blank"' + rel + ">");
+    });
+  });
+
   return {
     dir: {
       input: "src",
